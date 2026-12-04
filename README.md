@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/rishabhyadav30/DSA/tree/master/0130-surrounded-regions) |
 | [0198-house-robber](https://github.com/rishabhyadav30/DSA/tree/master/0198-house-robber) |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
 | [0733-flood-fill](https://github.com/rishabhyadav30/DSA/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/rishabhyadav30/DSA/tree/master/1020-number-of-enclaves) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rishabhyadav30/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -128,4 +129,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/rishabhyadav30/DSA/tree/master/0070-climbing-stairs) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
+## Sliding Window
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/rishabhyadav30/DSA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
